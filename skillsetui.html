@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4.0 Technologies</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #0f172a; 
+        color: #e5e5e5;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+      }
+
+      .heading h1 {
+        color: #00b0d7;
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+      }
+
+      .heading p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+        margin-bottom: 40px;
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+         gap: 10px;
+      }
+
+      .tags span {
+        color: #2da1c9;
+        border: 1px solid #2da1c9;
+        border-radius: 25px;
+        padding: 10px 20px;
+        font-size: 1rem;
+        white-space: nowrap;
+        transition: all 0.3s ease-in-out;
+        cursor: pointer;
+      }
+
+      .tags span:hover {
+        background-color: #2da1c9;
+        color: #0f172a;
+      }
+
+      
+      @media (max-width: 1024px) {
+        .heading h1 {
+          font-size: 2rem;
+        }
+
+        .heading p {
+          font-size: 1rem;
+        }
+
+        .tags span {
+          font-size: 0.95rem;
+          padding: 8px 16px;
+        }
+      }
+
+     
+      @media (max-width: 600px) {
+        .container {
+          text-align: center;
+        }
+
+        .heading h1 {
+          font-size: 1.6rem;
+        }
+
+        .heading p {
+          font-size: 0.9rem;
+        }
+
+        .tags {
+          justify-content: center;
+        }
+
+        .tags span {
+          flex: 1 1 auto;
+          font-size: 0.85rem;
+          padding: 8px 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="heading">
+        <h1>4.0 Technologies</h1>
+        <p>
+          The careers of today's undergraduates will potentially lie around 4.0
+          technologies irrespective of their branch. Join the community to stay
+          up to date with rapidly changing tech and the skills needed by the
+          industry.
+        </p>
+      </div>
+
+      <div class="tags">
+        <span>Tech Foundations</span>
+        <span>Full Stack Development</span>
+        <span>Cyber Security</span>
+        <span>IoT Developer</span>
+        <span>AI/ML</span>
+        <span>Data Science</span>
+        <span>Space Mission</span>
+        <span>Big Data</span>
+        <span>Cyber Physical Systems</span>
+        <span>3D Printing</span>
+        <span>VR/AR Development</span>
+        <span>Gene Editing</span>
+      </div>
+    </div>
+  </body>
+</html>
